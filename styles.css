@@ -1,0 +1,350 @@
+*{
+ margin: 0px;
+ padding: 0px;   
+ border: 0px;
+ box-sizing: border-box;
+}
+body{
+    padding: 5px 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    padding: 0 20px;
+    display:flex;
+  
+    
+}
+header .titulo{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 2.5em;
+    color: #ff5a5f;
+}
+
+header .titulo .logo-airbnb{
+    background-image: url("img/logo/Airbnb_Logo_Bélo.svg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 129px;
+    height: 40px;
+}
+
+header .MENU-PRINCIPAL{
+ width: 40%;
+ height: 100%;
+ padding: 0px 10px;
+}
+header .login{
+ width: 30%;
+ height: 100%;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+
+header .login a{
+display: inline-block;
+width: 180px;   
+height: 30px;
+text-decoration: none;
+color: black;
+border-radius: 20px;
+text-align: center;
+line-height: 30px;
+background-color: white;
+transition: all 0.5s ease;
+}
+
+
+header .login a:hover{
+    background-color: rgb(198, 197, 197);
+    transition: all 0.5s ease;
+}
+
+header .login-icon{
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+}
+
+header .login .login-bg-icon{
+
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+     background-color: rgb(198, 197, 197);
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+
+}
+
+header .login .login-bg-icon:hover{
+
+    width: 45px;
+    height: 45px;
+}
+
+header .login .globo-img{
+
+    background-image: url("img/icons/internet.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+header .login .menu-img{
+
+    background-image: url("img/icons/internet.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header .MENU-PRINCIPAL ul{
+    height: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header .MENU-PRINCIPAL ul li{
+font-size: 1.2em;
+cursor: pointer;
+display: flex;
+align-items: center;
+padding-bottom: 7px;
+}
+
+header .MENU-PRINCIPAL ul li :hover{
+font-size: bold;
+border-bottom: 2px solid black;
+
+}
+
+header .MENU-PRINCIPAL .nav-icon{
+
+display: inline-block;
+width: 35px;
+height: 35px;
+margin-right: 8px;
+}
+
+
+
+
+.MENU-PRINCIPAL .alojamiento
+{
+ background-image: url("img/icons/alojamiento.png");
+ background-size: cover;
+ background-repeat: no-repeat;
+}
+.MENU-PRINCIPAL .Experiencias
+{
+ background-image: url("img/icons/experiencias.png");
+ background-size: cover;
+ background-repeat: no-repeat;
+}
+.MENU-PRINCIPAL .Servicios
+{
+ background-image: url("img/icons/servicios.png");
+ background-size: cover;
+ background-repeat: no-repeat;
+}
+
+
+
+/* BUSCADOR */
+
+.buscador{
+
+    width: 100%;
+    height: 80px;
+    background-color: rgb(230, 230, 230);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.buscador .buscador-container{
+width: 60%;
+height: 50px;
+padding: 0 5px;
+border-radius: 25px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: white;
+}
+
+.buscador .buscador-input{
+    width: 20%;
+    height: 90%;
+    border-radius: 20px;
+    padding: 0px 20px;
+    font-size: 1.2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.buscador .buscador-input p{
+    font-size: 0.8em;
+    font-size: bold;
+    
+}
+.buscador .buscador-input input{
+    width:100% ;
+    height: 30px;
+    border: none;
+    outline: none;
+    font-size: 0.9em;
+    color: gray;
+}
+
+
+.buscador-button .buscador-middle::after{
+    content:"";
+    width:1.5px;
+    height:30px;
+     background-color: rgb(198, 197, 197);
+    position: absolute;
+    left: 58%;
+}
+
+.buscador-button .buscador-middle::before{
+    content:"";
+    width:1.5px;
+    height:30px;
+    background-color: white;
+    position: absolute;
+    left: 39%;
+}
+
+
+
+.buscador .buscador-button
+{
+width: 40px;
+height: 40px;
+background-color:red;
+border-radius: 50%;
+font-size: 1.2em;
+cursor: pointer;
+transition: all 0.3s ease;
+background-image:url("img/icons/busqueda-de-lupa.png");
+background-size: 50%;
+background-repeat: no-repeat;
+background-position: center;
+}
+/* RESULTADOS */
+
+.resultados{
+    width:100%;
+    height: auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+}
+
+.resultados .resultados-seccion{
+    width:100% ;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+
+.resultados .resultados-seccion h2{
+    
+    height: 30px;
+    padding-top: 5px;
+    font-size: 1em;
+    align-self: flex-start;
+    justify-self: center;
+   
+}
+
+.resultados .resultados-lista{
+    width: 100%;
+    height: 290px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.resultados .resultados-lista .resultado{
+
+    width: 200px;
+    height: 260px;
+    background-color:white;
+    margin: 0px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.resultados .resultados-lista .resultado .sitio-thumbnail{
+    width:180px;
+    height: 180px;
+    border-radius: 20px;
+    background-image: url("img/habita/medidas.dormitorio.estandar.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.resultados .resultados-lista .resultado .sitio-mensaje{
+    width: 120px;
+    height: 40px;
+    padding-left: 8px;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    left: 10px;
+    top: 10px; 
+    border-radius: 15px; 
+    font-size: 0.8em;
+    font-weight: bold;  
+
+}
+
+.resultados .resultados-lista .resultado .sitio-descripcion{
+    width: 100%;
+    height: 50px;
+    padding: 0px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.resultados .resultados-lista .resultado .sitio-descripcion h4{
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.resultados .resultados-lista .resultado .sitio-descripcion .sitio-fechas{
+    font-size: 0.7em;
+    color: gray;
+}
+
+.resultados .resultados-lista .resultado .sitio-descripcion .sitio-precio{
+   font-size: 0.7em;
+   color: gray; 
+}
